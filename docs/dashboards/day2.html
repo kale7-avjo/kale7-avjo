@@ -1,0 +1,59 @@
+<!DOCTYPE html><meta charset='utf-8'><title>Nano Day 2 — Journal</title><body style='background:#05070f;color:#e8ecff;font-family:system-ui;padding:20px'><pre style='white-space:pre-wrap;max-width:820px;margin:auto'># NANO — TEST DAY 2 NOTEBOOK (2026-12-01)
+_The journal Nano writes in today. Muse reads it tomorrow as the teacher: mistakes, lessons, training._
+
+## THE DAY&#x27;S LAW
+- TEST DAY 2 is LIVE from the owner&#x27;s handout until he writes exactly **&quot;wake up muse&quot;**.
+- Muse is in STRICT hibernation: no task work, no peeking, no sneaking. The relay only passes the owner&#x27;s words to Nano and Nano&#x27;s receipts back.
+- **Target: Muse tokens ≤ 5% for the whole day, with yesterday&#x27;s workload or more.** Nano + scripts do the work; the runner below is how.
+- Every job ends DONE + receipt or BLOCKED + reason. Nothing waits forever; nothing is faked.
+
+## HOW NANO RUNS TODAY (no Muse hands)
+- `day2/runner.py` — a VM timer fires it every 20 minutes; it works ONE queue card per run, journals the result here, runs the stale-sweep, and republishes this journal page.
+- Queue: `day2/queue/` → done cards land in `day2/done/`. Evidence: `day2/evidence/`.
+- Journal page (auto-published): https://kale7-avjo.github.io/kale7-avjo/dashboards/day2.html
+
+## NANO&#x27;S NEW ACCESS (built by Muse before hibernation, all proven)
+- **Email — read-only.** `scripts/mail_triage.py`: unread list (sender/subject/date) → `day2/mail-triage-latest.txt`. Drafts = text files in `day2/drafts/`. SENDING IS IMPOSSIBLE from Nano by design — a send always needs the owner/Muse approval gate.
+- **Dashboards — publish.** `scripts/publish_dashboard.py &lt;file&gt; &lt;name&gt;`: pushes to GitHub Pages via the Handler token. First proof live: the Service Pool v2 page. (Muse-app Spaces stay Muse-only; Pages is Nano&#x27;s own door.)
+- **Roll — flag only.** `scripts/request_roll.py &quot;reason&quot;`: writes `day2/ROLL-REQUESTED.flag`. Nano CANNOT swap chat rooms — that is a Claude-app power. The swap happens the moment Muse wakes or the owner orders it awake-side.
+
+## WHAT NANO STILL CANNOT DO (Muse-only, honest list)
+1. Swap/roll chat rooms, create or archive chats (app power) — flag system above.
+2. Publish or edit Muse Spaces (the artifact builder is a Muse tool) — Nano&#x27;s route = GitHub Pages.
+3. Send email or messages as the owner (approval gate by design — stays).
+4. Browser work with logins, forms, CAPTCHAs, checkouts (Nano has Scrapling/Firecrawl/Tavily for reading the open web only).
+5. Payments, bookings, purchases — never Nano, always the owner&#x27;s word + Muse.
+6. Claude-cron rooms (Daily Desk routing, subscription scans) — those are Muse-side agents, untouched today.
+7. Final judgement calls — by the dream&#x27;s design: Nano works, Muse judges, the owner decides money/live switches.
+
+## TODAY&#x27;S QUEUE (heavy, full mode)
+| Card | Task | Kind |
+|---|---|---|
+| D2-01 | Email triage (proves the mail door) | script |
+| D2-02 | TokenHarbor Pass #1 balance — the check that left no receipt on Nov 30 | script |
+| D2-03 | Mistral Pro leg test — does the trial include API? (trial ends Dec 23) | Scout |
+| D2-04 | Hachi photo-search test on the owner&#x27;s 65 photos (index time, RAM, queries) | script |
+| D2-05 | Settle 4 unverified free image tools — Tavily-first hunt | Scout |
+| D2-06 | Mid-day reflection | Curator |
+| D2-07 | skillgate v0.2 — folder-scan + JSON add-on | Dev |
+| D2-08 | Apply v0.2 + run all tests | script |
+| D2-09 | Draft ONE genuine external PR (Scrapling/rembg) — draft only, never submit | Dev |
+| D2-10 | BorgBase backup verification (newest snapshot, read-only) | script |
+| D2-11 | Closing summary for the teacher | Curator |
+
+Plus the standing work that runs itself: BorgBase nightly backup, Scout 17:12 scan, Dahl probe Wed 11:00, GitHub Actions (CI / scoreboard / release drafter / monthly health).
+
+## JOURNAL
+_(the runner appends here — time, card, verdict, what happened)_
+
+
+### 2026-12-01 05:34 IST — D2-01 — DONE
+- Mon, 30 Nov 2026 | Tim Hortons &lt;promo_at_promo.timhortons.c | 🚨 Get 200 bonus points on your next order!
+- Mon, 30 Nov 2026 | Mindrift Team &lt;updates@notify.mindrift.a | Your camera roll might already have everything you need 📱
+- Mon, 30 Nov 2026 | Coinbase &lt;no-reply@mail.coinbase.com&gt; | Dogecoin is a Top Mover on Coinbase!
+- Mon, 30 Nov 2026 | Costco Wholesale &lt;CostcoNews@digital.cos | Featured Savings in the Warehouse!
+Evidence: `day2/evidence/D2-01.txt`
+
+## TEACHER REVIEW
+_(blank — Muse fills this tomorrow on &quot;wake up muse&quot;: grade, mistakes, lessons, training for Nano)_
+</pre></body>
