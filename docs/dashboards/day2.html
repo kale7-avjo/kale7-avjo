@@ -146,6 +146,16 @@ Evidence: `file /home/hatch/workspace/muse-vps/day2/evidence/D2-19-evidence.txt 
 5. Belongs adjacent: feed
 Evidence: `file /home/hatch/workspace/muse-vps/day2/evidence/D2-21-evidence.txt (1257 chars)`
 
+
+### 2026-12-01 16:13 IST — D2-22 — DONE
+**1) What it does**
+- **Radar:** daily scan of OpenRouter + OpenCode Zen public catalogs; logs new/dropped free models, promos, anonymous models; daily report.
+- **Quota:** `ftb quota` shows per-platform limit state, each line tagged with source; learns 429 types from responses (platform-pause vs model-cooldown); local request/token counters.
+- **Router:** local OpenAI-compatible proxy; auto-switches only among free models on quota/rate-limit/outage; never falls through to paid.
+- **Delegate:** `ftb delegate &quot;task&quot; --dir` hands a whole job to OpenCode running Zen free models (allowed by ToS); returns `{ok,model,output,attempts}`.
+- **Cannot-spend safety:** strict price==0 on every field, unk
+Evidence: `file /home/hatch/workspace/muse-vps/day2/evidence/D2-22-evidence.txt (5800 chars)`
+
 ## TEACHER REVIEW
 _(blank — Muse fills this tomorrow on &quot;wake up muse&quot;: grade, mistakes, lessons, training for Nano)_
 </pre></body>
