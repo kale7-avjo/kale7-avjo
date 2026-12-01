@@ -213,6 +213,18 @@ Evidence: `crawl https://github.com/openclaw/openclaw, https://github.com/letta-
 **rakazo** — DOOR: YES. Type: base URL (per-user OpenAI-compatible endpo
 Evidence: `tavily 4 credits used`
 
+
+### 2026-12-01 22:35 IST — D2-27 — DONE
+**OpenClaw**
+RAM: 4 GB minimum for practical agent workload (Bluehost, Ma); 1 GB claimed elsewhere (OneClaw) but contradicted. Beside it: Docker 24+, Nginx/Caddy, systemd. Complaints: multiple OOM/memory-growth GitHub issues (#63526 RSS climbs, #45440 near-full RAM in ~1 min on Pi with only gateway+node, #68545 600+ MB); restart doesn&#x27;t reduce. **NO-FIT** (4 GB &gt; 2 GB, leak-prone).
+
+**elizaOS**
+RAM: 4 GB recommended deploy (docs); 16 GB min on GPU path. Beside it: Docker, 40 GB disk, TEE pod. Complaints: none found. **NO-FIT** (4 GB &gt; 2 GB).
+
+**Letta**
+RAM: conflicting — Railway says 1 GB min / 2 GB rec; selfhost.directory says 4 GB min; deployable.sh stack needs 2.5 GiB. Beside it: Postgres
+Evidence: `tavily 5 credits used`
+
 ## TEACHER REVIEW
 _(blank — Muse fills this tomorrow on &quot;wake up muse&quot;: grade, mistakes, lessons, training for Nano)_
 </pre></body>
