@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Smart Service Pool</title><style>
+:root{--bg:#08090c;--r:18px;--r2:12px;--pad:16px;--sh:0 1px 0 oklch(1 0 0/.08) inset,0 1px 2px oklch(0 0 0/.5),0 12px 32px -8px oklch(0 0 0/.65);--shh:0 1px 0 oklch(1 0 0/.14) inset,0 2px 4px oklch(0 0 0/.5),0 20px 48px -10px oklch(0 0 0/.75);--ease:cubic-bezier(.2,0,0,1)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(120% 80% at 50% -20%,#1a1d26 0%,var(--bg) 60%);color:#e8eaf0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;padding:clamp(20px,4vw,48px)}
+header{margin:0 0 28px}
+h1{margin:0;font-size:clamp(24px,3.2vw,34px);font-weight:650;letter-spacing:-.02em}
+.sub{margin:6px 0 0;color:#9aa0ad;font-size:14px;display:flex;gap:10px;align-items:center}
+.dot{width:6px;height:6px;border-radius:50%;background:#5ee7a0;box-shadow:0 0 10px #5ee7a0}
+.grid{display:grid;gap:var(--pad);grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{background:linear-gradient(160deg,oklch(1 0 0/.075),oklch(1 0 0/.03));backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid transparent;border-radius:var(--r);padding:var(--pad);box-shadow:var(--sh);transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .15s var(--ease);animation:fadeSlideIn .3s var(--ease) both}
+.card h3{margin:0 0 6px;font-size:15px;font-weight:600;letter-spacing:-.01em}
+.card p{margin:0;color:#9aa0ad;font-size:13px;font-variant-numeric:tabular-nums}
+.chip{display:inline-block;margin-top:10px;padding:3px 9px;border-radius:calc(var(--r2) - 4px);background:oklch(1 0 0/.08);color:#cfd5e2;font-size:11px;font-weight:550;letter-spacing:.01em}
+@media (hover:hover){
+.card:hover{transform:translateY(-3px);box-shadow:var(--shh);background-color:oklch(1 0 0/.03)}
+}
+.card:active{transform:scale(.96);transition:transform .15s var(--ease)}
+@keyframes fadeSlideIn{from{opacity:0;transform:translateY(12px);filter:blur(4px)}to{opacity:1;transform:none;filter:blur(0)}}
+@media (prefers-reduced-motion:reduce){.card{animation:none;transition:none}}
+</style></head><body>
+<header><h1>Smart Service Pool</h1><p class="sub"><span class="dot"></span>22 services</p></header>
+<main class="grid"><div class="card"><span class="chip">LIVE / usable now</span><h3>Scrapling (own tool)</h3><p>unlimited, 0 cost</p></div>
+<div class="card"><span class="chip">LIVE / usable now</span><h3>Tavily</h3><p>1,000 cr plan, key cap 980, 0 used</p></div>
+<div class="card"><span class="chip">LIVE / usable now</span><h3>Brave Search API</h3><p>free key (found 2026-11-29)</p></div>
+<div class="card"><span class="chip">LIVE / usable now</span><h3>Firecrawl free</h3><p>1,025/mo, refreshes 2026-12-25</p></div>
+<div class="card"><span class="chip">LIVE / usable now</span><h3>Firecrawl EDU</h3><p>944 left, refreshes 2026-12-22</p></div>
+<div class="card"><span class="chip">LIVE / usable now</span><h3>Activepieces</h3><p>1,000 cr/mo, resets 26th</p></div>
+<div class="card"><span class="chip">LIVE / usable now</span><h3>Tendem.ai</h3><p>$50 credit</p></div>
+<div class="card"><span class="chip">LIVE / usable now</span><h3>Toloka Platform</h3><p>$50 credit</p></div>
+<div class="card"><span class="chip">LIVE / usable now</span><h3>Jina Reader</h3><p>free, no key (rate-limited)</p></div>
+<div class="card"><span class="chip">LIVE / usable now</span><h3>BorgBase</h3><p>10 GB + 2 repos, free forever (official page verified 2026-11-29</p></div>
+<div class="card"><span class="chip">LIVE / usable now</span><h3>Drumbeats</h3><p>Free plan $0 forever: 200K beats/mo, up to 50 monitors (official</p></div>
+<div class="card"><span class="chip">ADDED 2026-11-29 e</span><h3>Shodan (Academic membership, owner-stated)</h3><p>100 query credits + 100 scan credits, 0% used (owner); API verif</p></div>
+<div class="card"><span class="chip">ADDED 2026-11-29 e</span><h3>UNiDAYS</h3><p>student account</p></div>
+<div class="card"><span class="chip">ADDED 2026-11-29 e</span><h3>Student Beans</h3><p>student account</p></div>
+<div class="card"><span class="chip">ADDED 2026-11-29 e</span><h3>Figma Education plan</h3><p>signed up 2026-07-01 (owner-stated)</p></div>
+<div class="card"><span class="chip">ADDED 2026-11-29 e</span><h3>StudentWowDeals</h3><p>account at studentwowdeals.com</p></div>
+<div class="card"><span class="chip">ADDED 2026-11-29 e</span><h3>OnTheHub</h3><p>edu account</p></div>
+<div class="card"><span class="chip">ADDED 2026-11-29 e</span><h3>Mistral Pro plan trial</h3><p>1-month trial ENDS 2026-12-23</p></div>
+<div class="card"><span class="chip">ADDED 2026-11-29 e</span><h3>Composio</h3><p>account owner&#x27;s; MCP connector setup started 2026-11-29</p></div>
+<div class="card"><span class="chip">ADDED 2026-11-30</span><h3>DeepAI (deepai.org)</h3><p>Free account: up to 250 Theos/day WEB CHAT only (site&#x27;s own page</p></div>
+<div class="card"><span class="chip">PARKED / locked</span><h3>Firecrawl one-time reserve</h3><p>10,025 cr</p></div>
+<div class="card"><span class="chip">PARKED / locked</span><h3>Nebius AI Cloud</h3><p>$25 credit</p></div></main>
+</body></html>
