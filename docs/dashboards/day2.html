@@ -225,6 +225,18 @@ RAM: 4 GB recommended deploy (docs); 16 GB min on GPU path. Beside it: Docker, 4
 RAM: conflicting — Railway says 1 GB min / 2 GB rec; selfhost.directory says 4 GB min; deployable.sh stack needs 2.5 GiB. Beside it: Postgres
 Evidence: `tavily 5 credits used`
 
+
+### 2026-12-01 22:37 IST — D2-28 — DONE
+**(1) YES.** A small OpenBot-like shell (front door + named agents + routines) can be built from scratch on the Nano engine, by us.
+
+**(2) Parts list**
+*Already exists &amp; proven:* manager.py job router (lanes, expiry-first, floors); receipt-per-job + DONE/BLOCKED contract; 164 done / 19 blocked evidence; sweep.py stale/unverified catcher; queue/work.JSON; file memory (MEMORY/HANDOVER/registers); qmd search; static dashboards; Telegram pattern (known-good design, needs rewire).
+*Missing:*
+- Front door (Telegram/webhook → job card) — small script
+- Named-agent registry (name → lane/routine binding) — small
+- Routine scheduler (cron-like triggers → job cards) — small
+- Front-door auth/allowlist
+
 ## TEACHER REVIEW
 _(blank — Muse fills this tomorrow on &quot;wake up muse&quot;: grade, mistakes, lessons, training for Nano)_
 </pre></body>
