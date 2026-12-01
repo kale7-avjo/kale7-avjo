@@ -302,6 +302,54 @@ def load_agents():
     display: flex;
     flex-dire
 
+
+### 2026-12-01 22:55 IST — D2-31 — DONE
+```go
+package main
+
+import (
+	&quot;bytes&quot;
+	&quot;encoding/json&quot;
+	&quot;fmt&quot;
+	&quot;io&quot;
+	&quot;net/http&quot;
+	&quot;os&quot;
+	&quot;os/exec&quot;
+	&quot;path/filepath&quot;
+	&quot;runtime&quot;
+	&quot;strings&quot;
+	&quot;sync&quot;
+	&quot;time&quot;
+
+	_ &quot;embed&quot;
+)
+
+//go:embed gui.html
+var guiHTML []byte
+
+type ProviderKeys struct {
+	Packet     string `json:&quot;packet&quot;`
+	Verboo2    string `json:&quot;verboo2&quot;`
+	Nvidia     string `json:&quot;nvidia&quot;`
+	Tokenharbor string `json:&quot;tokenharbor&quot;`
+}
+
+type Usage struct {
+	TotalPoolTokens int `json:&quot;total_pool_tokens&quot;`
+	JobsDone        int `json:&quot;jobs_done&quot;`
+	JobsBlocked     int `json:&quot;jobs_blocked&quot;`
+}
+
+type Agent struct {
+	ID   string `json:&quot;id&quot;`
+	Name string `json:&quot;name&quot;`
+	Lane string `json:&quot;lane&quot;`
+	Soul string `json:&quot;soul&quot;`
+}
+
+type Leg struct {
+	Base  string
+
 ## TEACHER REVIEW
 _(blank — Muse fills this tomorrow on &quot;wake up muse&quot;: grade, mistakes, lessons, training for Nano)_
 </pre></body>
