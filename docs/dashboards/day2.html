@@ -237,6 +237,39 @@ Evidence: `tavily 5 credits used`
 - Routine scheduler (cron-like triggers → job cards) — small
 - Front-door auth/allowlist
 
+
+### 2026-12-01 22:42 IST — D2-29 — DONE
+===FILE: server.py===
+import http.server, json, subprocess, threading, time, secrets, os
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+MUSE = BASE.parent
+PORT = 8799
+
+# auth token, created on first run
+TOKENDIR = BASE / &quot;private&quot;
+TOKENDIR.mkdir(exist_ok=True)
+TOKENFILE = TOKENDIR / &quot;token.txt&quot;
+if TOKENFILE.exists():
+    TOKEN = TOKENFILE.read_text().strip()
+else:
+    TOKEN = secrets.token_hex(8)
+    TOKENFILE.write_text(TOKEN)
+    print(&quot;TOKEN:&quot;, TOKEN)
+
+_counter = 0
+_lock = threading.Lock()
+
+def next_job():
+    global _counter
+    with _lock:
+        _counter += 1
+        return &quot;SH-&quot; + str(int(time.time())) + &quot;-&quot; + str(_counter)
+
+def load_agents():
+    return json.loads(
+
 ## TEACHER REVIEW
 _(blank — Muse fills this tomorrow on &quot;wake up muse&quot;: grade, mistakes, lessons, training for Nano)_
 </pre></body>
